@@ -74,7 +74,7 @@ public class SimpleChileVisualization extends JFrame {
         if (currentDate.get(Calendar.YEAR) >= 1971) {
             System.out.println("[ЦРУ] Автоматическая активация (симуляция начата после 1970)");
             ciaEscalation.activate();
-        }
+        
 
         // Уменьшаем высоту карты
         chileMap.setPreferredSize(new Dimension(800, 450)); // было 600, стало 450
